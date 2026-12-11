@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8ee"/>
+      <stop offset="100%" stop-color="#ebd5c4"/>
+    </linearGradient>
+    <linearGradient id="flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="100%" stop-color="#e5cbb8"/>
+    </linearGradient>
+    <radialGradient id="seal" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9b2f50"/>
+      <stop offset="55%" stop-color="#5e1d37"/>
+      <stop offset="100%" stop-color="#3c0f21"/>
+    </radialGradient>
+  </defs>
+  <!-- Envelope body -->
+  <rect x="4" y="12" width="56" height="40" rx="7" fill="url(#bg)" stroke="#c39a54" stroke-width="2.6"/>
+  <!-- Bottom fold lines -->
+  <path d="M7 50 L32 32 L57 50" fill="none" stroke="#c39a54" stroke-width="1.6" stroke-opacity="0.65"/>
+  <!-- Top flap -->
+  <path d="M6 15 L32 36 L58 15" fill="url(#flap)" stroke="#c39a54" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Royal burgundy wax seal -->
+  <circle cx="32" cy="35" r="10.5" fill="url(#seal)" stroke="#e7ce99" stroke-width="1.6"/>
+  <!-- Tiny golden heart inside seal -->
+  <path d="M32 39.6 C32 39.6 26.8 36.4 26.8 33.4 C26.8 31.8 28.1 30.7 29.6 30.7 C30.6 30.7 31.5 31.3 32 32.1 C32.5 31.3 33.4 30.7 34.4 30.7 C35.9 30.7 37.2 31.8 37.2 33.4 C37.2 36.4 32 39.6 32 39.6 Z" fill="#f3dfb3"/>
+</svg>
